@@ -7,11 +7,11 @@ void main() async {
   try {
     await Firebase.initializeApp(
       options: const FirebaseOptions(
-        apiKey: "AIzaSyDY9AwEd9WTKWnRhC5dWPFH_bk0e0DnmnM",
-        appId: "1:228895343294:web:d8695fa1d8df577d417d56",
-        messagingSenderId: "228895343294",
-        projectId: "flowpay-prod",
-        databaseURL: "https://flowpay-prod-default-rtdb.asia-southeast1.firebasedatabase.app/"
+        apiKey: "",
+        appId: "",
+        messagingSenderId: "",
+        projectId: "",
+        databaseURL: ""
       ),
     );
     print('Firebase initialized successfully');
